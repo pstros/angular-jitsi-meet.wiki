@@ -1,0 +1,1 @@
+I've created a basic version for Angular 4 [http://malcolmswaine.com/2017/11/get-jisti-meet-working-angular-4-application-hosted-node-js/](http://malcolmswaine.com/2017/11/get-jisti-meet-working-angular-4-application-hosted-node-js/)
